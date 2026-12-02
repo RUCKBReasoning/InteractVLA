@@ -6,7 +6,7 @@
 
 **Specify a target. Generate a motion. Inspect and refine.**
 
-[![Project page](https://img.shields.io/badge/Project_Page-Visit-008e89?style=flat-square)](https://lingwupro.github.io/InteractVLA/)
+[![Project page](https://img.shields.io/badge/Project_Page-Visit-008e89?style=flat-square)](https://ruckbreasoning.github.io/InteractVLA/)
 [![Paper](https://img.shields.io/badge/Paper-OpenReview-172f46?style=flat-square)](https://openreview.net/forum?id=ytXuX6Zm6J)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat-square)](pyproject.toml)
 [![Backends](https://img.shields.io/badge/Backends-PyTorch_%7C_JAX-008e89?style=flat-square)](#backends)
@@ -19,7 +19,7 @@
 
 **InteractVLA turns a frozen vision–language–action policy into an interactive tool for an agent.** The agent specifies an end-effector target; test-time geometric guidance steers the policy in its native action space. The generated action chunk then becomes feedback for the agent to inspect, revise, and execute.
 
-This repository contains the core runtime, PyTorch and JAX guidance implementations, model adapters, evaluation integrations, and SandboxRSI resources. The [project page](https://lingwupro.github.io/InteractVLA/) includes the method overview, results, and 85 demonstration videos.
+This repository contains the core runtime, PyTorch and JAX guidance implementations, model adapters, evaluation integrations, and SandboxRSI resources. The [project page](https://ruckbreasoning.github.io/InteractVLA/) includes the method overview, results, and 85 demonstration videos.
 
 ## Method
 
@@ -37,7 +37,7 @@ The default configuration uses 10 Euler evaluations, with input gradients at gen
 
 ## Results
 
-Results reproduced from the [project website](https://lingwupro.github.io/InteractVLA/#results). The tables retain the website’s values and evaluation notes; reference numbers refer to the [paper](https://openreview.net/forum?id=ytXuX6Zm6J). **Bold** marks InteractVLA results.
+Results reproduced from the [project website](https://ruckbreasoning.github.io/InteractVLA/#results). The tables retain the website’s values and evaluation notes; reference numbers refer to the [paper](https://openreview.net/forum?id=ytXuX6Zm6J). **Bold** marks InteractVLA results.
 
 ### LIBERO-Plus
 
@@ -124,7 +124,7 @@ Real-world manipulation on Dexmal. Task score and execution time (s) across four
 Use **Python 3.10 or newer**. Model inference additionally needs the environment and hardware required by your chosen upstream model.
 
 ```bash
-git clone https://github.com/LingwuPro/InteractVLA.git
+git clone https://github.com/RUCKBReasoning/InteractVLA.git
 cd InteractVLA
 
 python -m venv .venv
@@ -259,8 +259,8 @@ InteractVLA builds on pretrained VLA models and robotics environments. Bundled t
 
 <div align="center">
 
-**[Explore the project →](https://lingwupro.github.io/InteractVLA/)**
+**[Explore the project →](https://ruckbreasoning.github.io/InteractVLA/)**
 
-Source lives on `main` · The project website is maintained on [`gh-pages`](https://github.com/LingwuPro/InteractVLA/tree/gh-pages)
+Source lives on `main` · The project website is maintained on [`gh-pages`](https://github.com/RUCKBReasoning/InteractVLA/tree/gh-pages)
 
 </div>
